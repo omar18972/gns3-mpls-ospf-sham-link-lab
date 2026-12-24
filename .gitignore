@@ -1,0 +1,14 @@
+# Cisco IOS images are licensed software and must not be published
+*.image
+*.bin
+# GNS3 runtime data
+*.ghost
+*_lock
+*_log.txt
+*_stdout.txt
+*_nvram
+*_rom
+*_bootflash*
+*.log
+*.pcap
+*.backup
